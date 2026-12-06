@@ -3,7 +3,7 @@
 - **Candidate:** Shruti S
 - **College | Roll No.:** Vellore Institute of Technology Chennai | 23BCE1383
 - **GitHub URL:** https://github.com/shhruti-me/market-making-agent
-- **Target Commit SHA:**
+- **Target Commit SHA:** 9a5155bd6e1e292b3996e40a0c88c5b5ed7994dc
 
 ## 1. Problem Definition
 
