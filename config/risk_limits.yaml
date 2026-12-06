@@ -1,0 +1,7 @@
+risk:
+  max_abs_inventory: 50
+  max_order_size: 10
+  max_open_orders_per_side: 1
+  max_notional_exposure: "100000"
+  max_daily_loss: "1000"
+  kill_switch_enabled: false

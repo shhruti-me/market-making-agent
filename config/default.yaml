@@ -1,0 +1,26 @@
+agent:
+  mode: replay
+  symbol: SAMPLE
+  tick_size: "0.01"
+  lot_size: "1"
+  quote_refresh_ms: 100
+
+market_data:
+  max_staleness_ms: 500
+  require_monotonic_sequence: true
+
+strategy:
+  base_half_spread_ticks: 2
+  volatility_spread_multiplier: 1.0
+  inventory_skew_coefficient: 0.1
+  toxicity_spread_multiplier: 1.5
+  toxicity_pause_threshold: 0.85
+  toxicity_resume_threshold: 0.65
+  max_quote_size: 10
+  fair_value_microprice_weight: 0.5
+  horizon_seconds: 1.0
+
+simulation:
+  seed: 42
+  fee_per_unit: "0.0"
+  latency_ms: 10
